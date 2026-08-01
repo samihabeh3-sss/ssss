@@ -1,0 +1,7 @@
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\bin\Debug\neworderevent.exe.config
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\bin\Debug\neworderevent.exe
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\bin\Debug\neworderevent.pdb
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\obj\Debug\neworderevent.csproj.AssemblyReference.cache
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\obj\Debug\neworderevent.csproj.CoreCompileInputs.cache
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\obj\Debug\neworderevent.exe
+C:\Users\C-ROAD\OneDrive\Desktop\C#\neworderevent\neworderevent\obj\Debug\neworderevent.pdb
